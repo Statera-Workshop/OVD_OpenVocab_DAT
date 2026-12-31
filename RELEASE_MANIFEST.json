@@ -1,0 +1,10 @@
+{
+  "assets": [
+    {
+      "file": "ov_dat_model.pth",
+      "run": "ov_dat",
+      "sha256": "d87078722f88b300f16ae7d2c7c343edb599fac9671306e0e9dc282f5c3f0088",
+      "mb": 19.4
+    }
+  ]
+}
