@@ -1,0 +1,34 @@
+{
+  "model": "ov_dat_s782",
+  "group": "OVD",
+  "stage": "S-train",
+  "metric": "AP50_novel",
+  "value": 0.9868439839520188,
+  "baseline": 0.008327913676261149,
+  "criteria": {
+    "loss_drop": 0.8,
+    "metric_min": 0.2083
+  },
+  "status": "ok",
+  "reason": "",
+  "start": "2027-01-02 21:54:55",
+  "extra": {
+    "params": 4837702,
+    "light_reimplementation": true,
+    "data": "synthetic",
+    "seed": 782,
+    "bs": 32,
+    "images": 4000,
+    "ap50_base": 0.9826965717100528,
+    "simple_reference": 0.008327913676261149,
+    "steps_total": 16453,
+    "train_min": 9.1,
+    "peak_vram_gb": 2.1,
+    "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU"
+  },
+  "first10_loss": 1.0030462861062748,
+  "last10_loss": 0.44060540752222177,
+  "steps": 6534,
+  "gpu_h": 0.152,
+  "end": "2027-01-02 22:04:04"
+}
